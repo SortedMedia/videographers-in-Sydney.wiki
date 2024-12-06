@@ -16,7 +16,7 @@ The quality of a video largely depends on the equipment and techniques used. Sor
 Sorted Media has a long list of happy customers who have experienced firsthand the exceptional work of their videographers in Sydney. From heartfelt wedding videos to dynamic corporate films, the feedback from clients consistently highlights the professionalism and creativity of the Sorted Media team.
 
 ### Booking Your Videographer in Sydney
-Booking your [videographers in Sydney](https://sortedmedia.com.au/videographers/sydney-nsw/) with Sorted Media is a straightforward process. They provide flexible packages tailored to meet various budgets and needs. By choosing Sorted Media, you can have peace of mind knowing that you are working with the best in the industry, dedicated to making your event unforgettable.
+Booking your videographers in Sydney with Sorted Media is a straightforward process. They provide flexible packages tailored to meet various budgets and needs. By choosing Sorted Media, you can have peace of mind knowing that you are working with the best in the industry, dedicated to making your event unforgettable.
 
 In summary, when it comes to finding the best videographers in Sydney, Sorted Media is the name you can trust. Their commitment to quality, creativity, and client satisfaction sets them apart in the competitive field of videography. Whether you are planning a wedding, or corporate event, or need a promotional video, Sorted Media has the expertise and passion to deliver exceptional results. Contact Sorted Media today to book the finest [videographers in Sydney](https://sortedmedia.com.au/) for your next event.
 
